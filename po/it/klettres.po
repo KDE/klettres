@@ -161,7 +161,7 @@ msgid ""
 "mode. The Kid mode has no menubar and the font is bigger in the statusbar."
 msgstr ""
 "Se sei nella modalità per ragazzi, facendo clic su questo pulsante passerai "
-"a quella per bambini. Nella modalità per bambini non c'è barra del menu, e "
+"a quella per bambini. Nella modalità per bambini non c'è barra dei menu, e "
 "la dimensione dei caratteri nella barra di stato è maggiore."
 
 #: klettres.cpp:170
@@ -253,7 +253,7 @@ msgstr "Tema"
 #: klettres.kcfg:23
 #, kde-format
 msgid "Whether the menubar is shown or hidden"
-msgstr "Se la barra del menu è visibile o nascosta"
+msgstr "Se la barra dei menu è visibile o nascosta"
 
 #. i18n: ectx: label, entry (Mode), group (General)
 #: klettres.kcfg:27
