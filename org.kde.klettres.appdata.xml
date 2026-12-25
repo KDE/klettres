@@ -44,6 +44,10 @@
   <name xml:lang="sa">KLettres इति</name>
   <name xml:lang="sk">KLettres</name>
   <name xml:lang="sl">KLettres</name>
+  <name xml:lang="sr">К‑слова</name>
+  <name xml:lang="sr-Latn">K‑slova</name>
+  <name xml:lang="sr-ijekavian">К‑слова</name>
+  <name xml:lang="sr-ijekavianlatin">K‑slova</name>
   <name xml:lang="sv">Klettres</name>
   <name xml:lang="tr">K Harfler</name>
   <name xml:lang="uk">KLettres</name>
@@ -85,6 +89,10 @@
   <summary xml:lang="sa">The Alphabet इति ज्ञातव्यम्</summary>
   <summary xml:lang="sk">Výuka abecedy</summary>
   <summary xml:lang="sl">Naučite se abecedo</summary>
+  <summary xml:lang="sr">Научите алфабет</summary>
+  <summary xml:lang="sr-Latn">Naučite alfabet</summary>
+  <summary xml:lang="sr-ijekavian">Научите алфабет</summary>
+  <summary xml:lang="sr-ijekavianlatin">Naučite alfabet</summary>
   <summary xml:lang="sv">Inlärning av alfabetet</summary>
   <summary xml:lang="tr">Abece Öğreticisi</summary>
   <summary xml:lang="ug">ئېلىپبە ئۆگىنىش</summary>
@@ -128,6 +136,10 @@
     <p xml:lang="sa">KLettres इति एकः अनुप्रयोगः विशेषतया उपयोक्तुः नूतनभाषायां वर्णमालां ज्ञातुं ततः सरलाक्षराणां पठनं ज्ञातुं च सहायतार्थं विनिर्मितः अस्ति । उपयोक्ता सार्धद्विवर्षीयः बालकः अथवा विदेशीयभाषायाः मूलभूतविषयान् ज्ञातुम् इच्छन् प्रौढः भवितुम् अर्हति । सम्प्रति २५ भाषाः उपलभ्यन्ते : अरबी, ब्राजीलियन पुर्तगाली, चेक्, डेनिश, डच्, ब्रिटिश आङ्ग्ल, अमेरिकी आङ्ग्ल, ध्वनिशास्त्र आङ्ग्ल, फ्रेंच, जर्मन, हिब्रू, हङ्गेरी, इटालियन, कन्नडा, लोसैक्सन, मलयालम्, नॉर्वेजियन बोकमाल्, पंजाबी, लुगाण्डा , रोमनीकृत हिन्दी, रूसी, स्पैनिश, स्लोवाक, तेलुगु तथा यूक्रेनी। KLettres कनिष्ठप्रयोक्तृणां कृते विशेषं उपयोक्तृ-अन्तरफलकं विषयवस्तु च प्रदाति ।</p>
     <p xml:lang="sk">KLettres je aplikácia špeciálne určená na pomoc pri výuke abecedy v novom jazyku a potom na naučenie čítania jednoduchých slabík. Používateľ môže byť malé dieťa od 2 a pol roka alebo dospelý, ktorý sa chce naučiť základy cudzieho jazyka. Aktuálne je dostupných 25 jazykov: arabčina, brazílska portugalčina, čeština, dánčina, holandčina, britská angličtina, americká angličtina, fonetická angličtina, francúzština, nemčina, hebrejčina, maďarčina, taliančina, kannadčina, dolná saština, malajalamčina, nórčina Bokmål, pandžábčina, lugandčina, romanizovaná hindčina, ruština, španielčina, slovenčina, telugčina a ukrajinčina. KLettres má špeciálne používateľské prostredie a témy pre mladších používateľov.</p>
     <p xml:lang="sl">KLettres je program, ki je bil zasnovan tako, da pomaga uporabniku pri učenju abecede njemu neznanega jezika in ga tudi nauči kako prebrati preproste zloge. Uporabnik je lahko otrok starejši od dveh let ali pa odrasli, ki se želi naučiti osnov tujega jezika. Trenutno je na voljo 25 jezikov: arabščina, brazilska portugalščina, češčina, danščina, nizozemščina, britanska angleščina, angleščina ZDA, fonetična angleščina, francoščina, nemščina, hebrejščina, madžarščina, italijanščina, kannadščina, spodnjesaščina, malajalamščina, knjižna norveščina, pandžabščina, jezik Luganda, Romanizirani hindi, ruščina, španščina, slovaščina, teluščina in ukrajinščina. KLettres za mlajše uporabnike ponuja poseben uporabniški vmesnik in teme.</p>
+    <p xml:lang="sr">Програм К‑слова посебно је осмишљен да помогне кориснику да научи алфабет новог језика, а затим и да чита једноставне слогове. Корисник може бити дете од две и по године навише или одрасла особа која жели да научи основе страног језика. Тренутно је доступно 25 језика: арапски, бразилски португалски, чешки, дански, холандски, британски енглески, амерички енглески, енглески гласови, француски, немачки, хебрејски, мађарски, италијански, канада, доњосаксонски, малајалам, норвешки (књижевни), панџаби, луганда, романизовани хинди, руски, шпански, словачки, телугу и украјински. За млађе кориснике програм има посебно корисничко сучеље и теме.</p>
+    <p xml:lang="sr-Latn">Program K‑slova posebno je osmišljen da pomogne korisniku da nauči alfabet novog jezika, a zatim i da čita jednostavne slogove. Korisnik može biti dete od dve i po godine naviše ili odrasla osoba koja želi da nauči osnove stranog jezika. Trenutno je dostupno 25 jezika: arapski, brazilski portugalski, češki, danski, holandski, britanski engleski, američki engleski, engleski glasovi, francuski, nemački, hebrejski, mađarski, italijanski, kanada, donjosaksonski, malajalam, norveški (književni), pandžabi, luganda, romanizovani hindi, ruski, španski, slovački, telugu i ukrajinski. Za mlađe korisnike program ima posebno korisničko sučelje i teme.</p>
+    <p xml:lang="sr-ijekavian">Програм К‑слова посебно је осмишљен да помогне кориснику да научи алфабет новог језика, а затим и да чита једноставне слогове. Корисник може бити дијете од двије и по године навише или одрасла особа која жели да научи основе страног језика. Тренутно је доступно 25 језика: арапски, бразилски португалски, чешки, дански, холандски, британски енглески, амерички енглески, енглески гласови, француски, њемачки, хебрејски, мађарски, италијански, канада, доњосаксонски, малајалам, норвешки (књижевни), панџаби, луганда, романизовани хинди, руски, шпански, словачки, телугу и украјински. За млађе кориснике програм има посебно корисничко сучеље и теме.</p>
+    <p xml:lang="sr-ijekavianlatin">Program K‑slova posebno je osmišljen da pomogne korisniku da nauči alfabet novog jezika, a zatim i da čita jednostavne slogove. Korisnik može biti dijete od dvije i po godine naviše ili odrasla osoba koja želi da nauči osnove stranog jezika. Trenutno je dostupno 25 jezika: arapski, brazilski portugalski, češki, danski, holandski, britanski engleski, američki engleski, engleski glasovi, francuski, njemački, hebrejski, mađarski, italijanski, kanada, donjosaksonski, malajalam, norveški (književni), pandžabi, luganda, romanizovani hindi, ruski, španski, slovački, telugu i ukrajinski. Za mlađe korisnike program ima posebno korisničko sučelje i teme.</p>
     <p xml:lang="sv">Klettres är ett program som är särskilt framtaget för att hjälpa användaren att lära sig alfabetet på ett nytt språk och sedan lära sig läsa enkla stavelser. Användaren kan vara ett litet barn från två och ett halvt år, eller en vuxen som vill lära sig grunderna i ett främmande språk. För närvarande är 25 språk är tillgängliga: amerikansk engelska, arabiska, brasiliansk portugisiska, brittisk engelska, danska, franska, hebreiska, holländska, italienska, kanaresiska, luganda, lågsaxiska, malayalam, norskt bokmål, phonics engelska, punjabi, romansk hindi, ryska, slovakiska, spanska, telugu, tjeckiska, tyska, ukrainska och ungerska.</p>
     <p xml:lang="tr">K Harfler, kullanıcının yeni bir dilde alfabeyi öğrenmesine ve ardından basit heceleri okumayı öğrenmesine yardımcı olmak için özel olarak tasarlanmış bir uygulamadır. Kullanıcı, iki buçuk yaşında küçük bir çocuk veya bir yabancı dilin temellerini öğrenmek isteyen bir yetişkin olabilir. Şu anda kullanılabilen yirmi beş dil vardır: Arapça, Brezilya Portekizcesi, Çekçe , Danca, Hollandaca, Britanya İngilizcesi, Amerikan İngilizcesi, Fonetik İngilizce, Fransızca, Almanca, İbrânîce, Macarca, İtalyanca, Kannadaca, Aşağı Saksonca, Malayalam Dili, Bokmål Norveççesi, Pencapça, Luganda, Romanlaştırılmış Hintçe, Rusça, İspanyolca, Slovakça, Teluguca ve Ukraynaca .</p>
     <p xml:lang="uk">KLettres — це програма, спеціально розроблена для того, щоб допомогти користувачеві вивчити абетку нової мови, а потім навчитися читати прості склади. Користувачем може бути як дитина віком від двох з половиною років, так і доросла людина, яка бажає вивчити основи іноземної мови. У поточній версії ви можете скористатися такими двадцятьма п’ятьма мовами: арабська, бразильська португальська, чеська, данська, голландська, британська англійська, американська англійська, фонетична англійська, французька, німецька, іврит, угорська, італійська, каннада, нижньосаксонська, луганда, малаялам, латинізована гінді, іспанська, російська,словацька, телугу та українська.</p>
@@ -177,6 +189,10 @@
       <caption xml:lang="sa">KLettres प्रशिक्षण सत्र</caption>
       <caption xml:lang="sk">Školenie KLettres</caption>
       <caption xml:lang="sl">Vaje branja s KLettres</caption>
+      <caption xml:lang="sr">Вежбање у програму К‑слова</caption>
+      <caption xml:lang="sr-Latn">Vežbanje u programu K‑slova</caption>
+      <caption xml:lang="sr-ijekavian">Вјежбање у програму К‑слова</caption>
+      <caption xml:lang="sr-ijekavianlatin">Vježbanje u programu K‑slova</caption>
       <caption xml:lang="sv">Övningssession i Klettres</caption>
       <caption xml:lang="tr">K Harfler alıştırma oturumu</caption>
       <caption xml:lang="uk">Навчальний сеанс KLettres</caption>
