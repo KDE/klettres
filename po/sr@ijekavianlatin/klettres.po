@@ -1,0 +1,563 @@
+# Translation of klettres.po into Serbian.
+# Bojan Bozovic <bole89@infosky.net>, 2003.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2004, 2005, 2006, 2007, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: klettres\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-01-03 00:39+0000\n"
+"PO-Revision-Date: 2026-12-24 21:10+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavianlatin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.11.4\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Bojan Božović,Nemanja Hiršl"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "bole89@infosky.net,nemhirsl@gmail.com"
+
+#: klettres.cpp:91
+#, kde-format
+msgid ""
+"The file sounds.xml was not found in\n"
+"$KDEDIR/share/apps/klettres/\n"
+"\n"
+"Please install this file and start KLettres again.\n"
+"\n"
+msgstr ""
+"Fajl sounds.xml nije pronađen u\n"
+"$KDEDIR/share/apps/klettres/\n"
+"\n"
+"Instalirajte ovaj fajl i pokrenite K‑slova ponovo.\n"
+"\n"
+
+#: klettres.cpp:94
+#, kde-format
+msgid "KLettres - Error"
+msgstr "K‑slova — greška"
+
+#: klettres.cpp:116
+#, kde-format
+msgid "New Sound"
+msgstr "Novi zvuk"
+
+#: klettres.cpp:120
+#, kde-format
+msgid "Play a new sound"
+msgstr "Pusti novi zvuk"
+
+#: klettres.cpp:121
+#, kde-format
+msgid ""
+"You can play a new sound by clicking this button or using the File menu, New "
+"Sound."
+msgstr ""
+"Novi zvuk možete pustiti klikom na ovo dugme, ili preko menija Fajl, Novi "
+"zvuk."
+
+#: klettres.cpp:124
+#, kde-format
+msgid "Get Alphabet in New Language..."
+msgstr "Dobavi alfabet u novom jeziku..."
+
+#: klettres.cpp:129
+#, kde-format
+msgid "Replay Sound"
+msgstr "Ponovo pusti zvuk"
+
+#: klettres.cpp:132
+#, kde-format
+msgid "Play the same sound again"
+msgstr "Pušta isti zvuk ponovo"
+
+#: klettres.cpp:134
+#, kde-format
+msgid ""
+"You can replay the same sound again by clicking this button or using the "
+"File menu, Replay Sound."
+msgstr ""
+"Možete ponovo pustiti isti zvuk klikom na ovo dugme ili preko menija Fajl, "
+"Ponovo pusti zvuk."
+
+#: klettres.cpp:140
+#, kde-format
+msgctxt "@label:listbox which difficulty level to use"
+msgid "L&evel"
+msgstr "&Nivo"
+
+#: klettres.cpp:141
+#, kde-format
+msgid "Select the level"
+msgstr "Izaberite nivo"
+
+#: klettres.cpp:142
+#, kde-format
+msgid ""
+"You can select the level: level 1 displays a letter and you hear it; level 2 "
+"does not display the letter, you only hear it; level 3 displays a syllable "
+"and you hear it; level 4 does not display the syllable, you only hear it."
+msgstr ""
+"Možete izabrati nivo: nivo 1 prikazuje slovo i čujete ga; nivo 2 ne "
+"prikazuje slovo, samo ga čujete; nivo 3 prikazuje slog i čujete ga; nivo 4 "
+"ne prikazuje slog, samo ga čujete."
+
+#: klettres.cpp:145
+#, kde-format
+msgctxt "@label:listbox"
+msgid "&Language"
+msgstr "&Jezik"
+
+#: klettres.cpp:148 klettres.cpp:149 klettres.cpp:150 klettres.cpp:151
+#, kde-format
+msgctxt "@item:inlistbox choose level"
+msgid "Level %1"
+msgid_plural "Level %1"
+msgstr[0] "nivo %1"
+msgstr[1] "nivo %1"
+msgstr[2] "nivo %1"
+msgstr[3] "nivo %1"
+
+#: klettres.cpp:156
+#, kde-format
+msgid "Themes"
+msgstr "Teme"
+
+#: klettres.cpp:159
+#, kde-format
+msgid "Select the theme"
+msgstr "Izaberite temu"
+
+# skip-rule: t-font
+#: klettres.cpp:160
+#, kde-format
+msgid ""
+"Here you can change the theme for KLettres. A theme consists in the "
+"background picture and the font color for the letter displayed."
+msgstr ""
+"Ovdje možete promijeniti temu za K‑slova. Tema se sastoji od pozadinske "
+"slike i boje kojom su slova prikazana."
+
+#: klettres.cpp:163
+#, kde-format
+msgid "Mode Kid"
+msgstr "Režim za djecu"
+
+# skip-rule: t-statusbar
+#: klettres.cpp:167
+#, kde-format
+msgid ""
+"If you are in the Grown-up mode, clicking on this button will set up the Kid "
+"mode. The Kid mode has no menubar and the font is bigger in the statusbar."
+msgstr ""
+"Ako ste u režimu za odrasle, klikom na ovo dugme dobićete režim za djecu. "
+"Dječji režim nema traku menija i font je veći u statusnoj traci."
+
+#: klettres.cpp:170
+#, kde-format
+msgid "Mode Grown-up"
+msgstr "Režim za odrasle"
+
+#: klettres.cpp:174
+#, kde-format
+msgid "The Grownup mode is the normal mode where you can see the menubar."
+msgstr ""
+"Režim za odrasle je normalan režim, u kome možete vidjeti traku menija."
+
+#. i18n: ectx: label, entry (Font), group (mFont)
+#: klettres.cpp:210 klettres.kcfg:51
+#, kde-format
+msgid "Font"
+msgstr "Font"
+
+#: klettres.cpp:210
+#, kde-format
+msgid "Font Settings"
+msgstr "Podešavanja fontova"
+
+#: klettres.cpp:212
+#, kde-format
+msgid "Timer"
+msgstr "Tajmer"
+
+#: klettres.cpp:212
+#, kde-format
+msgid "Timer Settings"
+msgstr "Postavke tajmera"
+
+#: klettres.cpp:230 klettres.cpp:298
+#, kde-format
+msgctxt "@info:status the current level chosen"
+msgid "(Level %1)"
+msgstr "(Nivo %1)"
+
+#: klettres.cpp:341
+#, kde-format
+msgid "Grown-up mode is currently active"
+msgstr "Režim za odrasle je trenutno aktivan"
+
+#: klettres.cpp:342
+#, kde-format
+msgid "Switch to Kid mode"
+msgstr "Prebaci na režim za djecu"
+
+#: klettres.cpp:360
+#, kde-format
+msgid "Kid mode is currently active"
+msgstr "Režim za djecu je trenutno aktivan"
+
+#: klettres.cpp:361
+#, kde-format
+msgid "Switch to Grown-up mode"
+msgstr "Prebaci na režim za odrasle"
+
+#: klettres.cpp:382
+#, kde-format
+msgid ""
+"File $KDEDIR/share/apps/klettres/%1.txt not found;\n"
+"please check your installation."
+msgstr ""
+"Fajl $KDEDIR/share/apps/klettres/%1.txt nije pronađen;\n"
+"provjerite svoju instalaciju."
+
+#: klettres.cpp:385
+#, kde-format
+msgid "Error"
+msgstr "Greška"
+
+#. i18n: ectx: label, entry (Language), group (General)
+#: klettres.kcfg:10
+#, kde-format
+msgid "Language"
+msgstr "Jezik"
+
+#. i18n: ectx: label, entry (Theme), group (General)
+#: klettres.kcfg:14
+#, kde-format
+msgid "Theme"
+msgstr "Tema"
+
+#. i18n: ectx: label, entry (MenuBarBool), group (General)
+#: klettres.kcfg:23
+#, kde-format
+msgid "Whether the menubar is shown or hidden"
+msgstr "Da li je traka menija prikazana ili skrivena"
+
+#. i18n: ectx: label, entry (Mode), group (General)
+#: klettres.kcfg:27
+#, kde-format
+msgid "Mode"
+msgstr "Režim"
+
+#. i18n: ectx: label, entry (Level), group (General)
+#: klettres.kcfg:35
+#, kde-format
+msgid "Difficulty level."
+msgstr "Nivo težine."
+
+#. i18n: ectx: label, entry (KidTimer), group (General)
+#: klettres.kcfg:41
+#, kde-format
+msgid "Kid Timer"
+msgstr "Tajmer za djecu"
+
+#. i18n: ectx: label, entry (GrownTimer), group (General)
+#: klettres.kcfg:45
+#, kde-format
+msgid "Grown-up Timer"
+msgstr "Tajmer za odrasle"
+
+#. i18n: ectx: Menu (file)
+#: klettresui.rc:4
+#, kde-format
+msgid "&File"
+msgstr "&Fajl"
+
+#. i18n: ectx: Menu (look_mode)
+#: klettresui.rc:15
+#, kde-format
+msgid "L&ook"
+msgstr "&Izgled"
+
+#. i18n: ectx: Menu (settings)
+#: klettresui.rc:23
+#, kde-format
+msgid "&Settings"
+msgstr "&Podešavanje"
+
+#. i18n: ectx: ToolBar (mainToolbar)
+#: klettresui.rc:33
+#, kde-format
+msgid "Main"
+msgstr "Glavna"
+
+#. i18n: ectx: ToolBar (specialCharToolbar)
+#: klettresui.rc:47
+#, kde-format
+msgid "Special Characters"
+msgstr "Posebni znakovi"
+
+#: klettresview.cpp:32
+#, kde-format
+msgid "Type the letter or syllable that you just heard"
+msgstr "Otkucajte slovo ili slog koji ste upravo čuli"
+
+#: klettresview.cpp:131
+#, kde-format
+msgctxt "%1 is uppercase letter, %2 is the same in lowercase"
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
+#: kltheme.cpp:36
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Kid"
+msgstr "dječja"
+
+#: kltheme.cpp:86
+#, kde-format
+msgctxt "@item:inlistbox desert theme for the interface"
+msgid "Desert"
+msgstr "pustinja"
+
+#: kltheme.cpp:136
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Savannah"
+msgstr "savana"
+
+#: kltheme.cpp:187
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Aqua"
+msgstr "voda"
+
+#: langutils.cpp:86
+#, kde-format
+msgid "Romanized Hindi"
+msgstr "Romanizovani hindi"
+
+#: langutils.cpp:88
+#, kde-format
+msgid "Luganda"
+msgstr "Luganda"
+
+#: langutils.cpp:90
+#, kde-format
+msgid "English Phonics"
+msgstr "Engleski glasovi"
+
+#: langutils.cpp:92
+#, kde-format
+msgid "Tswana"
+msgstr "Cvana"
+
+#: langutils.cpp:97
+#, kde-format
+msgctxt "@item:inlistbox no language for that locale"
+msgid "None"
+msgstr "nikakav"
+
+#: main.cpp:24
+#, kde-format
+msgid "KLettres"
+msgstr "K‑slova"
+
+#: main.cpp:24
+#, kde-format
+msgid ""
+"KLettres helps a very young child or an adult learning \n"
+"a new language by associating sounds and \n"
+"letters in this language.\n"
+"\n"
+"25 languages are available."
+msgstr ""
+"Program K‑slova pomaže vrlo mladom djetetu ili odrasloj osobi u učenju \n"
+"novog jezika povezivanjem \n"
+"zvukova i slova tog jezika.\n"
+"\n"
+"Na raspolaganju je 25 jezika."
+
+#: main.cpp:28
+#, kde-format
+msgid "(C) 2001-2011 Anne-Marie Mahfouf"
+msgstr "© 2001–2011, An Mari Mafu"
+
+#: main.cpp:29
+#, kde-format
+msgid "Anne-Marie Mahfouf"
+msgstr "An Mari Mafu"
+
+#: main.cpp:30
+#, kde-format
+msgid "Marc Cheng"
+msgstr "Marc Cheng"
+
+#: main.cpp:31
+#, kde-format
+msgid "Kids and grown-up oxygen icons"
+msgstr "Kiseoničke ikonice za djecu i odrasle"
+
+#: main.cpp:32
+#, kde-format
+msgid "Danny Allen"
+msgstr "Deni Alen"
+
+#: main.cpp:33
+#, kde-format
+msgid "SVG background pictures"
+msgstr "SVG pozadinske slike"
+
+#: main.cpp:34
+#, kde-format
+msgid "Robert Gogolok"
+msgstr "Robert Gogolok"
+
+#: main.cpp:35
+#, kde-format
+msgid "Support and coding guidance"
+msgstr "Podrška i vođstvo pri kodiranju"
+
+#: main.cpp:36
+#, kde-format
+msgid "Peter Hedlund"
+msgstr "Peter Hedlund"
+
+#: main.cpp:37
+#, kde-format
+msgid "Code for generating special characters' icons"
+msgstr "Kôd za generisanje ikona posebnih znakova"
+
+#: main.cpp:38
+#, kde-format
+msgid "Waldo Bastian"
+msgstr "Valdo Bastijan"
+
+#: main.cpp:39
+#, kde-format
+msgid "Port to KConfig XT, coding help"
+msgstr "Port na KConfigXT, pomoć pri kodiranju"
+
+#: main.cpp:40
+#, kde-format
+msgid "Pino Toscano"
+msgstr "Pino Toskano"
+
+#: main.cpp:41
+#, kde-format
+msgid "Code cleaning, Theme class"
+msgstr "Čišćenje koda, klasa teme"
+
+#: main.cpp:42
+#, kde-format
+msgid "Michael Goettsche"
+msgstr "Mihael Geče"
+
+#: main.cpp:43
+#, kde-format
+msgid "Timer setting widgets"
+msgstr "Kontrole za postavljanje tajmera"
+
+#: main.cpp:44
+#, kde-format
+msgid "Laurent Navet"
+msgstr "Laurent Navet"
+
+#: main.cpp:45
+#, kde-format
+msgid "Port to KDE Frameworks 5"
+msgstr "Prenošenje na 5. izdanje Radnih okvira KDE‑a"
+
+#: soundfactory.cpp:89
+#, kde-format
+msgid "Error while loading the sound names."
+msgstr "Greška pri učitavanju imena zvukova."
+
+#: timer.cpp:19 timer.cpp:20 timer.cpp:28 timer.cpp:29
+#, kde-format
+msgid "1 tenth of second"
+msgid_plural "%1 tenths of second"
+msgstr[0] "%1 desetinka sekunde"
+msgstr[1] "%1 desetinke sekunde"
+msgstr[2] "%1 desetinki sekunde"
+msgstr[3] "jedna desetinka sekunde"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: timerui.ui:51
+#, kde-format
+msgid "Set the time between 2 letters."
+msgstr "Postavi vrijeme između dva slova."
+
+#. i18n: ectx: property (toolTip), widget (QSlider, kcfg_KidTimer)
+#. i18n: ectx: property (toolTip), widget (QSlider, kcfg_GrownTimer)
+#: timerui.ui:91 timerui.ui:184
+#, kde-format
+msgid "Set the timer (in tenths of seconds)"
+msgstr "Postavi tajmer (u desetinkama sekunde)"
+
+#. i18n: ectx: property (whatsThis), widget (QSlider, kcfg_KidTimer)
+#: timerui.ui:94
+#, kde-format
+msgid ""
+"You can set the time between two letters in Kid mode. Default is 4 tenths of "
+"seconds but younger children might need longer time."
+msgstr ""
+"Možete zadati vrijeme između dva slova u režimu za djecu. Podrazumijevano je "
+"4 desetinke sekunde, ali mlađoj djeci može biti potrebno više vremena."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: timerui.ui:122
+#, kde-format
+msgid ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /></head><body style=\" "
+"white-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-"
+"weight:400; font-style:normal; text-decoration:none;\"><p style=\" margin-"
+"top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-"
+"indent:0; text-indent:0px;\">Kid Mode</p></body></html>"
+msgstr ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /></head><body style=\" "
+"white-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-"
+"weight:400; font-style:normal; text-decoration:none;\"><p style=\" margin-"
+"top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-"
+"indent:0; text-indent:0px;\">Režim za djecu</p></body></html>"
+
+#. i18n: ectx: property (whatsThis), widget (QSlider, kcfg_GrownTimer)
+#: timerui.ui:187
+#, kde-format
+msgid ""
+"You can set the time between two letters in Grown-up mode. Default is 2 "
+"tenths of seconds."
+msgstr ""
+"Možete zadati vrijeme između dva slova u režimu za odrasle. Podrazumijevano "
+"je 2 desetinke sekunde."
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: timerui.ui:215
+#, kde-format
+msgid ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /></head><body style=\" "
+"white-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-"
+"weight:400; font-style:normal; text-decoration:none;\"><p style=\" margin-"
+"top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-"
+"indent:0; text-indent:0px;\">Grown-up Mode</p></body></html>"
+msgstr ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /></head><body style=\" "
+"white-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-"
+"weight:400; font-style:normal; text-decoration:none;\"><p style=\" margin-"
+"top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-"
+"indent:0; text-indent:0px;\">Režim za odrasle</p></body></html>"
