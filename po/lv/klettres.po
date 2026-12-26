@@ -5,13 +5,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: klettres\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-01-03 00:39+0000\n"
-"PO-Revision-Date: 2024-10-10 18:49+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -40,16 +41,16 @@ msgid ""
 "Please install this file and start KLettres again.\n"
 "\n"
 msgstr ""
-"„sounds.xml“ datne nav atrasta mapē \n"
-"$KDEDIR/share/apps/klettres/data/\n"
+"Datne „sounds.xml“ nav atrasta mapē\n"
+"$KDEDIR/share/apps/klettres/\n"
 "\n"
-"Ieinstalējiet šo datni un ieslēdziet „KLettres“ no jauna.\n"
+"Instalējiet šo datni un palaidiet „KLettres“ vēlreiz.\n"
 "\n"
 
 #: klettres.cpp:94
 #, kde-format
 msgid "KLettres - Error"
-msgstr "KLettres — Kļūda"
+msgstr "KLettres — kļūda"
 
 #: klettres.cpp:116
 #, kde-format
@@ -92,7 +93,7 @@ msgid ""
 "File menu, Replay Sound."
 msgstr ""
 "Varat atkārtot to pašu skaņu vēlreiz, nospiežot šo pogu vai lietojot izvēlni "
-"„Fails“, „Atkārtot skaņu“."
+"„Datne“, „Atkārtot skaņu“."
 
 #: klettres.cpp:140
 #, kde-format
@@ -173,7 +174,8 @@ msgstr "Pieaugušo režīms"
 #: klettres.cpp:174
 #, kde-format
 msgid "The Grownup mode is the normal mode where you can see the menubar."
-msgstr "Pieaugušo režīms ir normālais režīms, kur varat redzēt izvēlnes joslu."
+msgstr ""
+"Pieaugušo režīms ir parastais režīms, kurā varat redzēt izvēlnes joslu."
 
 #. i18n: ectx: label, entry (Font), group (mFont)
 #: klettres.cpp:210 klettres.kcfg:51
@@ -392,7 +394,7 @@ msgstr ""
 #: main.cpp:28
 #, kde-format
 msgid "(C) 2001-2011 Anne-Marie Mahfouf"
-msgstr "(C) 2001—2011 Anne-Marie Mahfouf"
+msgstr "(C) 2001–2011 Anne-Marie Mahfouf"
 
 #: main.cpp:29
 #, kde-format
@@ -467,7 +469,7 @@ msgstr "Michael Goettsche"
 #: main.cpp:43
 #, kde-format
 msgid "Timer setting widgets"
-msgstr "Taimera iestatījumu sīkrīki"
+msgstr "Taimera iestatījumu logrīki"
 
 #: main.cpp:44
 #, kde-format
@@ -477,7 +479,7 @@ msgstr "Laurent Navet"
 #: main.cpp:45
 #, kde-format
 msgid "Port to KDE Frameworks 5"
-msgstr "Ports uz „KDE Frameworks 5“"
+msgstr "Portēšana uz „KDE Frameworks 5“"
 
 #: soundfactory.cpp:89
 #, kde-format
@@ -488,9 +490,9 @@ msgstr "Kļūda, ielādējot skaņu nosaukumus."
 #, kde-format
 msgid "1 tenth of second"
 msgid_plural "%1 tenths of second"
-msgstr[0] "sekundes %1 desmitdaļa"
-msgstr[1] "sekundes %1 desmitdaļas"
-msgstr[2] "sekundes %1 desmitdaļu"
+msgstr[0] "%1 sekundes desmitdaļa"
+msgstr[1] "%1 sekundes desmitdaļas"
+msgstr[2] "%1 sekundes desmitdaļu"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: timerui.ui:51
