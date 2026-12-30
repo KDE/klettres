@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-01-03 00:39+0000\n"
-"PO-Revision-Date: 2026-11-23 17:58+0300\n"
+"PO-Revision-Date: 2026-12-29 23:59+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -25,7 +25,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -49,13 +49,13 @@ msgstr ""
 "$KDEDIR/share/apps/klettres/data/ içinde\n"
 "sounds.xml dosyası bulunamadı\n"
 "\n"
-"Lütfen bu dosyayı kurun ve K Harfler’i yeniden başlatın.\n"
+"Lütfen bu dosyayı kurun ve KLettres’i yeniden başlatın.\n"
 "\n"
 
 #: klettres.cpp:94
 #, kde-format
 msgid "KLettres - Error"
-msgstr "K Harfler — Hata"
+msgstr "KLettres — Hata"
 
 #: klettres.cpp:116
 #, kde-format
@@ -152,7 +152,7 @@ msgid ""
 "Here you can change the theme for KLettres. A theme consists in the "
 "background picture and the font color for the letter displayed."
 msgstr ""
-"Buradan K Harfler temasını değiştirebilirsiniz. Bir tema, gösterilen harfin "
+"Buradan KLettres temasını değiştirebilirsiniz. Bir tema, gösterilen harfin "
 "metin renginden ve arka plan resminden ibarettir."
 
 #: klettres.cpp:163
@@ -293,7 +293,7 @@ msgstr "&Dosya"
 #: klettresui.rc:15
 #, kde-format
 msgid "L&ook"
-msgstr "&Bakış"
+msgstr "&Görünüş"
 
 #. i18n: ectx: Menu (settings)
 #: klettresui.rc:23
@@ -316,7 +316,7 @@ msgstr "Özel Karakterler"
 #: klettresview.cpp:32
 #, kde-format
 msgid "Type the letter or syllable that you just heard"
-msgstr "Duyduğunuz harfi yazın"
+msgstr "Az önce duyduğunuz harfi veya heceyi yazın"
 
 #: klettresview.cpp:131
 #, kde-format
@@ -340,7 +340,7 @@ msgstr "Çöl"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Savannah"
-msgstr "Savannah"
+msgstr "Savan"
 
 #: kltheme.cpp:187
 #, kde-format
@@ -377,7 +377,7 @@ msgstr "Hiçbiri"
 #: main.cpp:24
 #, kde-format
 msgid "KLettres"
-msgstr "K Harfler"
+msgstr "KLettres"
 
 #: main.cpp:24
 #, kde-format
@@ -388,11 +388,11 @@ msgid ""
 "\n"
 "25 languages are available."
 msgstr ""
-"K Harfler, bir dildeki sesleri ve harfleri ilişkilendirerek\n"
+"KLettres, bir dildeki sesleri ve harfleri ilişkilendirerek\n"
 "çok küçük bir çocuğun veya bir yetişkinin yeni bir dil\n"
 "öğrenmesine yardımcı olur.\n"
 "\n"
-"25 dil kullanılabilir."
+"25 dil kullanılabilirdir."
 
 #: main.cpp:28
 #, kde-format
@@ -452,7 +452,7 @@ msgstr "Waldo Bastian"
 #: main.cpp:39
 #, kde-format
 msgid "Port to KConfig XT, coding help"
-msgstr "KConfig XT dönüşümü, kodlama yardımı"
+msgstr "KConfig XT uyarlaması, kodlama yardımı"
 
 #: main.cpp:40
 #, kde-format
@@ -472,7 +472,7 @@ msgstr "Michael Goettsche"
 #: main.cpp:43
 #, kde-format
 msgid "Timer setting widgets"
-msgstr "Sayaç ayarları araç takımı"
+msgstr "Sayaç ayarlama araç takımları"
 
 #: main.cpp:44
 #, kde-format
@@ -482,7 +482,7 @@ msgstr "Laurent Navet"
 #: main.cpp:45
 #, kde-format
 msgid "Port to KDE Frameworks 5"
-msgstr "KDE Frameworks 5 Aktarımı"
+msgstr "KDE Frameworks 5 uyarlaması"
 
 #: soundfactory.cpp:89
 #, kde-format
@@ -507,7 +507,7 @@ msgstr "İki harf arasındaki zamanı ayarlayın."
 #: timerui.ui:91 timerui.ui:184
 #, kde-format
 msgid "Set the timer (in tenths of seconds)"
-msgstr "Sayacı ayarla (on saniye türünden)"
+msgstr "Sayacı ayarla (saniyenin onda biri türünden)"
 
 #. i18n: ectx: property (whatsThis), widget (QSlider, kcfg_KidTimer)
 #: timerui.ui:94
@@ -516,9 +516,9 @@ msgid ""
 "You can set the time between two letters in Kid mode. Default is 4 tenths of "
 "seconds but younger children might need longer time."
 msgstr ""
-"Çocuk kipinde, iki harf arasındaki zamanı ayarlayabilirsiniz. Varsayılan "
-"olan saniyenin 4 onluk birimidir, fakat daha gençler daha uzun bir süreye "
-"gereksinim duyabilirler."
+"Çocuk kipinde iki harf arasındaki süreyi ayarlayabilirsiniz. Varsayılan, "
+"saniyenin onda dördüdür; ancak daha küçük çocuklar daha uzun bir süreye "
+"gereksinim duyabilir."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: timerui.ui:122
@@ -543,8 +543,8 @@ msgid ""
 "You can set the time between two letters in Grown-up mode. Default is 2 "
 "tenths of seconds."
 msgstr ""
-"Yetişkin kipinde, iki harf arasındaki zamanı ayarlayabilirsiniz. Varsayılan "
-"olanı saniyenin 2 onluk birimidir."
+"Yetişkin kipinde iki harf arasındaki süreyi ayarlayabilirsiniz. Varsayılan, "
+"saniyenin onda ikisidir."
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: timerui.ui:215
